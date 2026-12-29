@@ -20,6 +20,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
+html,body{overflow-x:hidden}
 body{margin:0;color:var(--ink);font-family:var(--body);font-size:1.125rem;line-height:1.65;
   background:
     radial-gradient(1px 1px at 12% 22%, #fff 50%, transparent 51%),
@@ -106,13 +107,27 @@ h2{font-family:var(--display);font-size:clamp(1.7rem,4vw,2.3rem);margin:0 0 2rem
 .contact .mail:hover{text-decoration:underline}
 footer{padding:2.5rem 0;color:var(--muted);font-size:.95rem;border-top:1px solid var(--line)}
 @media (max-width:760px){
-  .stats{grid-template-columns:1fr 1fr}
+  body{font-size:1.05rem}
+  .wrap{padding:0 1.1rem}
+  header.top{flex-direction:column;align-items:flex-start;gap:.7rem;padding:1.1rem 0}
+  header.top nav{gap:1rem;font-size:.98rem}
+  .stats{grid-template-columns:1fr 1fr;gap:.7rem}
+  .stat{padding:1rem .9rem}
+  .stat b{font-size:1.55rem}
   .grid{grid-template-columns:1fr}
   .row{grid-template-columns:1fr;gap:.2rem}
-  .row .tag{text-align:left}
+  .row .tag{text-align:left;white-space:normal}
   .cols{grid-template-columns:1fr;gap:2.5rem}
-  .hero{padding:2.6rem 0}
-  .feature{padding:1.6rem}
+  .hero{padding:2.2rem 0 2.6rem}
+  .hero h1{font-size:clamp(2.5rem,13vw,3.6rem)}
+  .hero p.lead{font-size:1.12rem}
+  .cta{flex-direction:column;align-items:stretch}
+  .cta .btn{text-align:center}
+  section{padding:2.6rem 0}
+  .feature{padding:1.4rem 1.2rem;border-radius:.9rem}
+  .feature h3{font-size:1.45rem}
+  .links a{font-size:.92rem;padding:.55rem .9rem}
+  .contact .mail{font-size:1.25rem}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
