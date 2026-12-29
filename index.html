@@ -40,7 +40,7 @@ a{color:inherit}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
 header.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.4rem 0;font-family:var(--display);font-weight:700}
-header.top .brand{letter-spacing:.02em}
+header.top .brand{letter-spacing:.02em;white-space:nowrap}
 header.top nav{display:flex;gap:1.25rem;flex-wrap:wrap}
 header.top a{text-decoration:none;color:var(--muted)}
 header.top a:hover{color:var(--ink)}
@@ -109,8 +109,9 @@ footer{padding:2.5rem 0;color:var(--muted);font-size:.95rem;border-top:1px solid
 @media (max-width:760px){
   body{font-size:1.05rem}
   .wrap{padding:0 1.1rem}
-  header.top{flex-direction:column;align-items:flex-start;gap:.7rem;padding:1.1rem 0}
-  header.top nav{gap:1rem;font-size:.98rem}
+  header.top{flex-direction:column;align-items:flex-start;gap:.55rem;padding:1.1rem 0}
+  header.top .brand{font-size:1.15rem}
+  header.top nav{gap:1.1rem;font-size:1rem;flex-wrap:nowrap;overflow-x:auto;max-width:100%;padding-bottom:.2rem}
   .stats{grid-template-columns:1fr 1fr;gap:.7rem}
   .stat{padding:1rem .9rem}
   .stat b{font-size:1.55rem}
